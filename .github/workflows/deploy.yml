@@ -31,9 +31,11 @@ jobs:
           export PATH="$PATH:$HOME/.pub-cache/bin"
           dart pub global activate jaspr_cli
           dart pub global run jaspr_cli:jaspr build
+          ls -la build || true
+          ls -la build/jaspr || true
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: "build/jaspr"
 
