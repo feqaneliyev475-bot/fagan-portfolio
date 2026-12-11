@@ -1,6 +1,6 @@
 # portfolio
 
-Maharram Guliyev's portfolio, built with [Jaspr](https://jaspr.site) and pre-rendered to static HTML.
+Fagan Aliyev's portfolio, built with [Jaspr](https://jaspr.site) and pre-rendered to static HTML.
 
 ## Commands
 

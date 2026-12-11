@@ -9,9 +9,9 @@ class EmailService {
     required String email,
     required String message,
   }) async {
-    const serviceID = 'service_gs2flp9';
-    const templateID = 'template_fru8mij';
-    const publicKey = '8ZxHJWPmbm3JClkwK';
+    const serviceID = 'YOUR_SERVICE_ID';
+    const templateID = 'YOUR_TEMPLATE_ID';
+    const publicKey = 'YOUR_PUBLIC_KEY';
 
     try {
       final response = await http.post(

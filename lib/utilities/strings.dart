@@ -1,9 +1,9 @@
 class Strings {
   // Title
-  static const title = 'Maharram Guliyev';
-  static const siteTitle = 'Maharram Guliyev | Flutter Developer';
+  static const title = 'Fagan Aliyev';
+  static const siteTitle = 'Fagan Aliyev | Flutter Developer';
   static const description =
-      'Maharram Guliyev is a Flutter developer building iOS and Android apps. See his projects, experience and contact details.';
+      'Fagan Aliyev is a Flutter developer building iOS and Android apps. See his projects, experience and contact details.';
 
   // Buttons
   static const googlePlay = 'GOOGLE PLAY';
@@ -25,11 +25,11 @@ class Strings {
   static const tabWork = 'Work';
   static const tabAbout = 'About';
   static const tabContact = 'Contact';
-  static const copyright = '© Copyright - Maharram Guliyev';
+  static const copyright = '© Copyright - Fagan Aliyev';
 
   // Landing
   static const landing1 = 'Hi there!';
-  static const landing2 = 'I\'m Maharram, a\nmobile ';
+  static const landing2 = 'I\'m Fagan, a\nmobile ';
   static const landing3 = 'developer';
   static const landing4 = 'I\'m passionate about crafting experiences that are engaging, accessible, and user-centric.';
 
@@ -42,7 +42,7 @@ class Strings {
   // About
   static const aboutTitle = 'I\'m a Flutter\nDeveloper';
   static const aboutDesc =
-      'As a highly skilled Flutter developer with 6 years of extensive experience, I am proficient in creating visually stunning, high-performance mobile applications that run seamlessly on iOS and Android platforms. I am passionate about transforming innovative ideas into user-friendly and engaging digital experiences and confident in my ability to deliver exceptional results.';
+      'I am a Flutter developer who builds clean, fast and user-friendly mobile apps for iOS and Android. I enjoy turning ideas into simple, reliable products that people like to use.';
   static const resume = 'CV | Resume';
 
   // Jobs
