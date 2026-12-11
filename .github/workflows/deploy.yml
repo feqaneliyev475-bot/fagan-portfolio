@@ -1,0 +1,42 @@
+name: Deploy Jaspr to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Dart SDK 3.13.7
+        uses: dart-lang/setup-dart@v1
+        with:
+          sdk: "3.13.7"
+
+      - name: Activate jaspr_cli and build
+        run: |
+          export PATH="$PATH:$HOME/.pub-cache/bin"
+          dart pub global activate jaspr_cli
+          dart pub global run jaspr_cli:jaspr build
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "build/jaspr"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
